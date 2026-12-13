@@ -1,0 +1,19 @@
+{
+  "title": "Older bathroom before refit, Swinton",
+  "order": 8,
+  "work": "Bathroom fitting",
+  "area": "Swinton",
+  "days": "6",
+  "photos": [
+    {
+      "image": "/images/bathroom-06-before-bath.jpg",
+      "label": "Before",
+      "alt": "Older bathroom with a bath, tiled walls and a chrome towel radiator"
+    },
+    {
+      "image": "/images/bathroom-06-before-basin.jpg",
+      "label": "Before",
+      "alt": "Older bathroom with a pedestal basin and wall cabinet"
+    }
+  ]
+}

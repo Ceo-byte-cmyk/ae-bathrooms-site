@@ -1,0 +1,19 @@
+{
+  "title": "Bathroom with grey tiles and shower, Westhoughton",
+  "order": 9,
+  "work": "Bathroom fitting",
+  "area": "Westhoughton",
+  "days": "5",
+  "photos": [
+    {
+      "image": "/images/bathroom-07-grey-tiles.jpg",
+      "label": "After",
+      "alt": "Bathroom with grey tiles, glass-screened shower, wall-hung basin and black towel radiator"
+    },
+    {
+      "image": "/images/bathroom-07-shower-black-fittings.jpg",
+      "label": "After",
+      "alt": "Shower with black thermostatic fittings and a frameless glass screen"
+    }
+  ]
+}

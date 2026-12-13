@@ -1,0 +1,19 @@
+{
+  "title": "Kitchen with white units, Prestwich",
+  "order": 4,
+  "work": "Kitchen fitting",
+  "area": "Prestwich",
+  "days": "4",
+  "photos": [
+    {
+      "image": "/images/kitchen-02-white-units-hob.jpg",
+      "label": "Photo",
+      "alt": "White kitchen units with black handles, black worktop and built-in double oven"
+    },
+    {
+      "image": "/images/kitchen-02-white-units-sink.jpg",
+      "label": "Photo",
+      "alt": "White kitchen units with black handles and a black worktop under the window"
+    }
+  ]
+}

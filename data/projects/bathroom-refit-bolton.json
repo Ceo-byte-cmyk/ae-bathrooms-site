@@ -1,0 +1,24 @@
+{
+  "title": "Bathroom refit, Bolton",
+  "order": 1,
+  "work": "Bathroom fitting",
+  "area": "Bolton",
+  "days": "5",
+  "photos": [
+    {
+      "image": "/images/bathroom-01-before-old-corner-shower.jpg",
+      "label": "Before",
+      "alt": "Old bathroom before the refit, with a corner shower cubicle, pedestal basin and toilet"
+    },
+    {
+      "image": "/images/bathroom-01-after-bath-shower-screen.jpg",
+      "label": "After",
+      "alt": "New white bathroom with a bath, glass shower screen, shower head and pedestal basin"
+    },
+    {
+      "image": "/images/bathroom-01-after-towel-radiator.jpg",
+      "label": "After",
+      "alt": "New white bathroom with a heated towel rail, toilet, basin and marble-effect floor tiles"
+    }
+  ]
+}

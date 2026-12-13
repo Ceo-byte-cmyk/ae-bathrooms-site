@@ -3,30 +3,39 @@ media:
   output: /images
 content:
   - name: projects
-    label: Our work - projects
-    type: file
-    path: data/projects.json
+    label: "Our work - Проекти (снимки преди/след)"
+    type: collection
+    path: data/projects
     format: json
+    filename: "{primary}.json"
+    view:
+      primary: title
+      fields: [area, order]
     fields:
-      - name: projects
-        label: Projects
+      - { name: title, label: "Title / Заглавие (напр. Bathroom refit, Bolton)", type: string, required: true }
+      - { name: order, label: "Position / Място в списъка (1 = първи)", type: number }
+      - name: work
+        label: "Work / Вид работа"
+        type: select
+        options:
+          values: [Bathroom fitting, Kitchen fitting]
+        required: true
+      - { name: area, label: "Area / Район", type: string, required: true }
+      - { name: days, label: "Days / Дни (по желание)", type: string }
+      - name: photos
+        label: "Photos / Снимки (Add item = още една снимка)"
         type: object
         list: true
         fields:
-          - { name: title, label: Project title, type: string, required: true }
-          - { name: work, label: Type of work (Bathroom fitting / Kitchen fitting), type: string, required: true }
-          - { name: area, label: Area, type: string, required: true }
-          - { name: days, label: Days, type: string }
-          - name: photos
-            label: Photos
-            type: object
-            list: true
-            fields:
-              - { name: image, label: Photo, type: image, required: true }
-              - { name: alt, label: Photo description (for Google and screen readers), type: string, required: true }
-              - { name: label, label: Label (Before / After), type: string }
+          - { name: image, label: "Photo / Снимка", type: image, required: true }
+          - name: label
+            label: "Before or After / Преди или След"
+            type: select
+            options:
+              values: [Before, After, Photo]
+          - { name: alt, label: "Description / Описание (по желание - ако е празно, се попълва само)", type: string }
   - name: site
-    label: Phone, email and opening hours
+    label: "Phone and opening hours / Телефон и часове"
     type: file
     path: data/site.json
     format: json
@@ -36,7 +45,7 @@ content:
       - { name: open_time, label: Opens (e.g. 8:00), type: string, required: true }
       - { name: close_time, label: Closes (e.g. 18:00), type: string, required: true }
   - name: page-texts
-    label: Page texts (do not add or delete lines)
+    label: "Page texts / Текстове (не добавяй и не трий редове)"
     type: collection
     path: data/texts
     format: json

@@ -1,0 +1,19 @@
+{
+  "title": "Older bathroom before refit (blue mosaic), Whitefield",
+  "order": 10,
+  "work": "Bathroom fitting",
+  "area": "Whitefield",
+  "days": "7",
+  "photos": [
+    {
+      "image": "/images/bathroom-08-before-mosaic.jpg",
+      "label": "Before",
+      "alt": "Older bathroom with blue mosaic tiles, pedestal basin and patterned floor"
+    },
+    {
+      "image": "/images/bathroom-08-before-bath.jpg",
+      "label": "Before",
+      "alt": "Older bathroom with a bath, blue mosaic tiles and a curtain"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "title": "Bathroom with walk-in corner shower, Worsley",
+  "order": 2,
+  "work": "Bathroom fitting",
+  "area": "Worsley",
+  "days": "6",
+  "photos": [
+    {
+      "image": "/images/bathroom-02-during-brown-tiles.jpg",
+      "label": "Before / during work",
+      "alt": "Bathroom during the refit, brown wall tiles, wooden floor and a shower tray ready to fit"
+    },
+    {
+      "image": "/images/bathroom-02-after-quadrant-shower.jpg",
+      "label": "After",
+      "alt": "Finished bathroom with a gold-framed quadrant shower, toilet and light floor tiles"
+    },
+    {
+      "image": "/images/bathroom-02-after-gold-shower.jpg",
+      "label": "After",
+      "alt": "Gold-framed quadrant shower with marble-effect wall panels and a heated towel rail"
+    }
+  ]
+}

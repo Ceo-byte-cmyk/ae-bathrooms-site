@@ -1,0 +1,19 @@
+{
+  "title": "Bathroom with metro tiles, Salford",
+  "order": 6,
+  "work": "Bathroom fitting",
+  "area": "Salford",
+  "days": "7",
+  "photos": [
+    {
+      "image": "/images/bathroom-04-metro-tiles-bath.jpg",
+      "label": "Photo",
+      "alt": "Bathroom with grey metro tiles, a shower bath and a glass screen"
+    },
+    {
+      "image": "/images/bathroom-04-metro-tiles-basin.jpg",
+      "label": "Photo",
+      "alt": "Bathroom with grey metro tiles half-way up the wall, toilet and basin"
+    }
+  ]
+}
