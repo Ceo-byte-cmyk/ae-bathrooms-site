@@ -1,0 +1,27 @@
+media:
+  input: images
+  output: /images
+content:
+  - name: projects
+    label: Our work - projects
+    type: file
+    path: data/projects.json
+    format: json
+    fields:
+      - name: projects
+        label: Projects
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Project title, type: string, required: true }
+          - { name: work, label: Type of work (Bathroom fitting / Kitchen fitting), type: string, required: true }
+          - { name: area, label: Area, type: string, required: true }
+          - { name: days, label: Days, type: string }
+          - name: photos
+            label: Photos
+            type: object
+            list: true
+            fields:
+              - { name: image, label: Photo, type: image, required: true }
+              - { name: alt, label: Photo description (for Google and screen readers), type: string, required: true }
+              - { name: label, label: Label (Before / After), type: string }

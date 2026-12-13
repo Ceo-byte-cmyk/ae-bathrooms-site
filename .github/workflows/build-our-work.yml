@@ -1,0 +1,26 @@
+name: Rebuild Our work page
+on:
+  push:
+    branches: [main]
+    paths: ["data/projects.json", "tools/build_our_work.py"]
+permissions:
+  contents: write
+  pages: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/build_our_work.py
+      - name: Commit if changed
+        run: |
+          if [ -n "$(git status --porcelain our-work.html)" ]; then
+            git config user.name "site-bot"
+            git config user.email "site-bot@users.noreply.github.com"
+            git add our-work.html
+            git commit -m "Rebuild Our work page from data/projects.json"
+            git push
+            gh api -X POST repos/${{ github.repository }}/pages/builds || true
+          fi
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
