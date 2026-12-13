@@ -1,0 +1,22 @@
+{
+  "title": "About Adrian Ivanov | AE Bathrooms and Kitchens Fitters",
+  "description": "Adrian Ivanov runs AE Bathrooms and Kitchens Fitters Ltd in Bolton and Manchester. Bathroom and kitchen fitting since 2019.",
+  "items": [
+    {
+      "tag": "h1",
+      "text": "About Adrian"
+    },
+    {
+      "tag": "p",
+      "text": "Adrian Ivanov is the owner of AE Bathrooms and Kitchens Fitters Ltd (Companies House 11965776). The company has been fitting bathrooms and kitchens since 2019."
+    },
+    {
+      "tag": "li",
+      "text": "12 months guarantee on labour"
+    },
+    {
+      "tag": "li",
+      "text": "Covea Insurance, £1,000,000, valid until 23 October 2027"
+    }
+  ]
+}

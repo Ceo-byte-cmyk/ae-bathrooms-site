@@ -25,3 +25,28 @@ content:
               - { name: image, label: Photo, type: image, required: true }
               - { name: alt, label: Photo description (for Google and screen readers), type: string, required: true }
               - { name: label, label: Label (Before / After), type: string }
+  - name: site
+    label: Phone, email and opening hours
+    type: file
+    path: data/site.json
+    format: json
+    fields:
+      - { name: phone, label: Phone (UK format, e.g. 07707 768330 - also used for Call and WhatsApp), type: string, required: true }
+      - { name: email, label: Email, type: string, required: true }
+      - { name: open_time, label: Opens (e.g. 8:00), type: string, required: true }
+      - { name: close_time, label: Closes (e.g. 18:00), type: string, required: true }
+  - name: page-texts
+    label: Page texts (do not add or delete lines)
+    type: collection
+    path: data/texts
+    format: json
+    fields:
+      - { name: title, label: Page title in Google (SEO), type: string }
+      - { name: description, label: Short description in Google (SEO), type: text }
+      - name: items
+        label: Text lines in order of the page
+        type: object
+        list: true
+        fields:
+          - { name: tag, label: Type (do not change - p text, h1/h2/h3 headings, li list item), type: string }
+          - { name: text, label: Text, type: text }
