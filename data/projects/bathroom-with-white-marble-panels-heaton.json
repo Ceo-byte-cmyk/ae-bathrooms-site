@@ -1,0 +1,19 @@
+{
+  "title": "Bathroom with white marble panels, Heaton",
+  "order": 7,
+  "work": "Bathroom fitting",
+  "area": "Heaton",
+  "days": "5",
+  "photos": [
+    {
+      "image": "/images/bathroom-05-white-marble-panels.jpg",
+      "label": "After",
+      "alt": "Bathroom with white marble-effect wall panels, bath and basin unit"
+    },
+    {
+      "image": "/images/bathroom-05-bath-toilet.jpg",
+      "label": "After",
+      "alt": "Bathroom with a bath, toilet and white marble-effect wall panels"
+    }
+  ]
+}

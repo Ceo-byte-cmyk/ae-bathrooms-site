@@ -1,0 +1,24 @@
+{
+  "title": "Bathroom with black-framed shower, Horwich East",
+  "order": 5,
+  "work": "Bathroom fitting",
+  "area": "Horwich East",
+  "days": "6",
+  "photos": [
+    {
+      "image": "/images/bathroom-03-black-frame-shower.jpg",
+      "label": "After",
+      "alt": "Bathroom with large marble-effect tiles, black-framed shower screen and a vanity basin"
+    },
+    {
+      "image": "/images/bathroom-03-shower-niche.jpg",
+      "label": "After",
+      "alt": "Shower with marble-effect tiles, a black-framed glass screen and a built-in niche"
+    },
+    {
+      "image": "/images/bathroom-03-wall-hung-toilet.jpg",
+      "label": "After",
+      "alt": "Bathroom with a wall-hung toilet, black taps and a black vanity unit"
+    }
+  ]
+}

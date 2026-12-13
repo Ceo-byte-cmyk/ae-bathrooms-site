@@ -1,0 +1,24 @@
+{
+  "title": "Fitted kitchen with black worktop, Lostock",
+  "order": 3,
+  "work": "Kitchen fitting",
+  "area": "Lostock",
+  "days": "4",
+  "photos": [
+    {
+      "image": "/images/kitchen-01-after-cabinets.jpg",
+      "label": "After",
+      "alt": "New light grey kitchen cabinets with black handles and a black worktop"
+    },
+    {
+      "image": "/images/kitchen-01-after-oven-hob.jpg",
+      "label": "After",
+      "alt": "New fitted kitchen with built-in oven, hob and black worktop"
+    },
+    {
+      "image": "/images/kitchen-01-after-extractor.jpg",
+      "label": "After",
+      "alt": "New kitchen with a black extractor hood, colourful splashback and built-in oven"
+    }
+  ]
+}
